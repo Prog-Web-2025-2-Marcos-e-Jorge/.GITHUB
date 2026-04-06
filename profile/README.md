@@ -32,6 +32,12 @@ O sistema é desenhado para servir três públicos principais:
 * **Notificações e Lembretes:** E-mails ou mensagens automáticas para confirmar agendamentos e lembrar os clientes da hora marcada.
 * **Sistema de Avaliação:** Clientes podem deixar notas e comentários sobre os serviços prestados.
 
+
+## 🚀 Versão estável
+A versão estável do projeto com a interface web e o tratamento de erros pode ser acessada na release oficial:
+[Release v2.0.0-p2](https://github.com/Prog-Web-2025-2-Marcos-e-Jorge/ClickAgenda/releases/tag/v2.0.0-p2)
+
+
 ## 👨‍💻 Integrantes
 
 * **Jorge** - [@github-do-jorge](https://github.com/github-do-jorge)
